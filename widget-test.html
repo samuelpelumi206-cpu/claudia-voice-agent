@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Widget Test</title>
+</head>
+<body>
+    <h1>Test Page for Claudia Widget</h1>
+    <p>The widget should appear in the bottom right corner.</p>
+    
+    <!-- Load widget in iframe -->
+    <iframe 
+        src="src/widget/claudia-widget.html" 
+        style="
+            position: fixed;
+            bottom: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            pointer-events: none;
+            z-index: 9999;
+        "
+        frameborder="0">
+    </iframe>
+    
+    <style>
+        iframe {
+            pointer-events: none;
+        }
+        iframe > * {
+            pointer-events: auto;
+        }
+    </style>
+</body>
+</html>
