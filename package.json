@@ -4,10 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "node index.js",
-    "test-api": "node test-elevenlabs.js"
-  },
+  "start": "node index.js",
+  "dev": "node index.js",
+  "test-api": "node test-elevenlabs.js"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",

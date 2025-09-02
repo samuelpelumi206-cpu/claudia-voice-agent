@@ -136,11 +136,11 @@
             
             // Send to API
             try {
-                const response = await fetch('http://localhost:3000/api/voice/message', {
+                const API_URL = 'https://claudia-voice-agent-production.up.railway.app/api/voice'; {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ sessionId, message })
-                });
+                };
                 
                 const data = await response.json();
                 
